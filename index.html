@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=0.65, maximum-scale=1.0, user-scalable=yes">
+    <title>Abasabeza Honore | Software Engineer</title>
+    <meta name="description" content="Software Engineer specializing in backend systems, AI, and scalable architectures">
+    <meta name="keywords" content="Software Engineer, Backend Developer, AI, Django, Node.js, Full Stack">
+    <meta name="author" content="Abasabeza Honore">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;500;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Honore.</div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button id="nav-toggle" class="nav-toggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+                <button id="theme-toggle" class="theme-toggle">
+                    <span class="material-symbols-outlined">dark_mode</span>
+                </button>
+                <span class="material-symbols-outlined nav-icon">terminal</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Side Navigation Bar (Social Anchors) -->
+    <aside class="social-sidebar">
+        <div class="social-links">
+            <a class="social-link" href="https://github.com/Drehhs" target="_blank">
+                <span class="material-symbols-outlined">code</span>
+            </a>
+            <a class="social-link" href="https://linkedin.com/in/abahonore" target="_blank">
+                <span class="material-symbols-outlined">share</span>
+            </a>
+            <a class="social-link" href="#">
+                <span class="material-symbols-outlined">chat</span>
+            </a>
+            <a class="social-link" href="#">
+                <span class="material-symbols-outlined">terminal</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-background">
+                <div class="hero-blob hero-blob-1"></div>
+                <div class="hero-blob hero-blob-2"></div>
+            </div>
+            <div class="hero-content">
+                <span class="hero-subtitle">Software Engineer | AI and Backend Systems</span>
+                <h1 class="hero-title">
+                    Abasabeza <br/> <span class="hero-title-highlight">Honore</span>
+                </h1>
+                <p class="hero-description">
+                    Building intelligent and scalable systems through architectural logic and modern engineering patterns.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">View Projects</a>
+                    <a class="btn btn-secondary" href="assets/docs/Abasabeza Honoré — CV.pdf" download>Download CV</a>
+                </div>
+            </div>
+            <!-- Scroll Indicator -->
+            <div class="hero-scroll">
+                <span class="material-symbols-outlined">expand_more</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img alt="Abasabeza Honore" src="assets/images/profile.png">
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">The Philosophy</h2>
+                    <p class="about-bio">
+                        Software Engineer with a Bachelor of Business Information Technology and training in Embedded Systems, IoT, and Edge AI. I focus on building robust backend systems, high-performance APIs, and data-driven applications. My primary interest lies in the intersection of intelligent systems and scalable architectures.
+                    </p>
+                    <div class="skills-overview">
+                        <div class="skill-card">
+                            <h3 class="skill-title">Backend Core</h3>
+                            <p class="skill-description">Django, Node, Express. High-concurrency systems and RESTful API design.</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3 class="skill-title">Edge Intelligence</h3>
+                            <p class="skill-description">TinyML, Edge AI, Arduino. Bringing neural networks to low-power hardware.</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3 class="skill-title">Database Architecture</h3>
+                            <p class="skill-description">MySQL, PostgreSQL, MongoDB. Data normalization and performance tuning.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects / Work Showcase -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <div class="section-header-content">
+                    <span class="section-subtitle">Selected Works</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="backend">Backend</button>
+                    <button class="filter-btn" data-filter="ai">AI</button>
+                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                </div>
+            </div>
+            <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-category="ai">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <span class="project-icon"></span>
+                            </div>
+                            <img alt="Rwooga 3D Platform" src="assets/images/project1.png">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Rwooga 3D Visualization Platform</h3>
+                                <div class="project-links">
+                                    <a href="https://rwooga-project.vercel.app/" class="project-link" target="_blank">
+                                        <span class="material-symbols-outlined">link</span>
+                                    </a>
+                                    <a href="https://github.com/Solvit-Africa-Training-Center/rwooga-backend" class="project-link" target="_blank">
+                                        <span class="material-symbols-outlined">code</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="project-description">
+                                Rwooga is a business that transforms complex ideas into stunning 3D visualizations, animations, and precision-engineered 3D printed products.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Django</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">PostgreSQL</span>
+                                <span class="tag">3D</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-category="fullstack">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <span class="project-icon"></span>
+                            </div>
+                            <img alt="E-Commerce Platform" src="assets/images/project2.png">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Full Stack E-Commerce Engine</h3>
+                                <div class="project-links">
+                                    <a href="https://honored.vercel.app/" class="project-link" target="_blank">
+                                        <span class="material-symbols-outlined">link</span>
+                                    </a>
+                                    <a href="https://github.com/Drehhs/drf_project" class="project-link" target="_blank">
+                                        <span class="material-symbols-outlined">code</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="project-description">
+                                Engineered a normalized database with 15+ tables and integrated mobile money payments. Achieved a 40% reduction in load time and 60% manual task reduction.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Django</span>
+                                <span class="tag">Python</span>
+                                <span class="tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience / Timeline -->
+        <section id="experience" class="experience-section">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Dec 2025 - Mar 2026</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Django Backend Developer</h3>
+                        <p class="timeline-company">Solvit Africa</p>
+                        <p class="timeline-description">Architected robust Django applications with integrated authentication systems and scalable RESTful APIs. Enforced strict security practices and optimized backend performance.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Apr 2025 - Jul 2025</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Software Developer Intern</h3>
+                        <p class="timeline-company">Softhub Group</p>
+                        <p class="timeline-description">Focused on query optimization and performance tuning, yielding a 35% improvement in system responsiveness. Implemented collaborative features within an Agile workflow.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Aug 2024 - Dec 2024</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">IT Support Intern</h3>
+                        <p class="timeline-company">Saltel Ltd</p>
+                        <p class="timeline-description">Managed complex network configurations and maintained internal database systems, ensuring 99.9% uptime for critical infrastructure components.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills / Expertise -->
+        <section id="skills" class="skills-section">
+            <h2 class="skills-title">Toolbox</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <span class="skill-category-title">Languages</span>
+                    <ul class="skill-list">
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>Java</li>
+                        <li>C++ / PHP</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-category-title">Frameworks</span>
+                    <ul class="skill-list">
+                        <li>Django / Node.js</li>
+                        <li>Express.js</li>
+                        <li>React</li>
+                        <li>JavaFX</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-category-title">AI & IoT</span>
+                    <ul class="skill-list">
+                        <li>TinyML</li>
+                        <li>Edge AI</li>
+                        <li>Arduino</li>
+                        <li>TensorFlow Lite</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-category-title">Databases</span>
+                    <ul class="skill-list">
+                        <li>PostgreSQL</li>
+                        <li>MySQL</li>
+                        <li>MongoDB</li>
+                        <li>Redis</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-category-title">Tools</span>
+                    <ul class="skill-list">
+                        <li>Git / GitHub</li>
+                        <li>Linux / Apache</li>
+                        <li>Postman</li>
+                        <li>Docker</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <span class="skill-category-title">Practices</span>
+                    <ul class="skill-list">
+                        <li>Agile / OOP</li>
+                        <li>Design Patterns</li>
+                        <li>Code Review</li>
+                        <li>Security Audit</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials / Recommendations -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="testimonial">
+                <span class="testimonial-icon material-symbols-outlined">format_quote</span>
+                <blockquote class="testimonial-quote">
+                    Honore possesses a unique ability to bridge the gap between high-level backend architecture and low-level embedded intelligence. His system thinking is truly exceptional.
+                </blockquote>
+                <cite class="testimonial-author">— Senior Software Architect, Tech Innovation Labs</cite>
+            </div>
+        </section>
+
+        <!-- Blog page -->
+        <section id="blog" class="blog-section">
+            <div class="blog-header">
+                <h2 class="section-title">Latest Insights</h2>
+                <a class="blog-link" href="#">Read All Posts</a>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img alt="Backend Systems" src="assets/images/blog1.png">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Backend Architecture</span>
+                        <h3 class="blog-title">The Modern Guide to Scalable Backend Systems</h3>
+                        <p class="blog-excerpt">Exploring horizontal scaling, load balancing, and the role of microservices in high-traffic environments...</p>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img alt="Edge AI" src="assets/images/blog2.png">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Edge Intelligence</span>
+                        <h3 class="blog-title">Edge AI: Bringing Logic to the Periphery</h3>
+                        <p class="blog-excerpt">How TinyML is revolutionizing IoT by enabling intelligence directly on sensors, reducing latency and cost...</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-grid">
+                <div>
+                    <h2 class="contact-title">Let's <br/> Collaborate.</h2>
+                    <p class="contact-description">I'm currently open to new opportunities and interesting projects. Whether you have a question or just want to say hi, my inbox is always open.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="material-symbols-outlined contact-icon">alternate_email</span>
+                            <span>absbzhonore@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="material-symbols-outlined contact-icon">location_on</span>
+                            <span>Kigali, Rwanda</span>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a class="contact-social-link" href="https://github.com/Drehhs">GitHub</a>
+                        <a class="contact-social-link" href="https://linkedin.com/in/abahonore">LinkedIn</a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input class="form-input" id="name" name="name" placeholder=" " type="text" required>
+                        <label class="form-label" for="name">Your Name</label>
+                        <span class="form-error" id="name-error">Please enter your name</span>
+                    </div>
+                    <div class="form-group">
+                        <input class="form-input" id="email" name="email" placeholder=" " type="email" required>
+                        <label class="form-label" for="email">Email Address</label>
+                        <span class="form-error" id="email-error">Please enter a valid email</span>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input" id="message" name="message" placeholder=" " rows="4" required></textarea>
+                        <label class="form-label" for="message">Message</label>
+                        <span class="form-error" id="message-error">Please enter your message</span>
+                    </div>
+                    <button class="btn btn-full btn-primary" type="submit">Send Message</button>
+                    <div class="form-success" id="form-success">
+                        Thank you for your message! I'll get back to you soon.
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-logo">Honore.</div>
+                <div class="footer-copyright">
+                    © 2024 Abasabeza Honore. Built with Architectural Logic.
+                </div>
+                <div class="footer-links">
+                    <a href="#">Source Code</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#top">Back to Top</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="cursor"></div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
