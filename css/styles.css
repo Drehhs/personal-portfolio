@@ -639,28 +639,72 @@ section {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--spacing-2xl);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-lg);
   max-width: 1200px;
   margin: 0 auto;
+  overflow-x: hidden;
 }
 
-@media (min-width: 768px) {
-  .projects-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+/* Force Projects Grid Layout */
+section#projects .projects-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+  gap: var(--spacing-lg) !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  overflow-x: hidden !important;
+}
+
+/* Force Blog Grid Layout */
+section#blog .blog-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+  gap: var(--spacing-lg) !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  overflow-x: hidden !important;
+}
+
+.projects.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow-x: hidden;
 }
 
 .project-card {
-  background-color: var(--bg-secondary);
-  border-radius: 12px;
+  background: var(--bg-secondary);
+  border-radius: var(--border-radius);
   overflow: hidden;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: all 0.3s ease;
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-card {
+  background: var(--bg-secondary);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
 .project-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 10px 30px rgba(0, 76, 237, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 76, 237, 0.3);
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 76, 237, 0.3);
 }
 
 .project-image {
